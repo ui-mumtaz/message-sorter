@@ -1,0 +1,14 @@
+[project]
+name = "message-sorter"
+version = "0.1.0"
+description = "Sorts customer messages: from word rules to machine learning"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "scikit-learn>=1.10.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
